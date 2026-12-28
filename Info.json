@@ -1,0 +1,13 @@
+{
+  "identifier": "voidheart/sylvawyespeedfix",
+  "name": "Sylva Wye Speed Fix",
+  "author": "Voidheart",
+  "url": "https://github.com/voidheartd/SylvaWyeSpeedFix",
+  "version": "1.0.0",
+  "description": "Removes the 15 MPH speed limit from the connection points of the Sylva Wye.",
+  "dependencies": {
+    "required": [
+      "rr/game >=0.6.0"
+    ]
+  }
+}
